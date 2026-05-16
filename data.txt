@@ -1,0 +1,17 @@
+Setting Up Bash
+Most Unix/Linux systems come with Bash pre-installed.
+
+To check if Bash is installed, open a terminal and type:
+
+bash --version
+If Bash isn't installed, you can install it using your system's package manager.
+
+For example, on Ubuntu/Debian, type:
+
+sudo apt-get install bash
+On macOS, you can install Bash via Homebrew:
+
+brew install bash
+On Windows, you can use WSL (Windows Subsystem for Linux) to run Linux or just use Git Bash for Windows.
+
+
