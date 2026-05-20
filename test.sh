@@ -1,3 +1,3 @@
-echo "What's your name?"
-read amor
-echo "Hello dear "$amor
+#!/bin/bash
+read -p "Which dir do you want to display?" directory
+cat $directory
